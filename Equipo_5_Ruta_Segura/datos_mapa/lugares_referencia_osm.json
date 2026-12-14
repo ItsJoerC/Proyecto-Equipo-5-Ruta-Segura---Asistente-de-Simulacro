@@ -1,0 +1,3254 @@
+[
+ {
+  "nombre": "Tienda",
+  "tipo": "mercado",
+  "lat": -0.2581903,
+  "lon": -78.4501505
+ },
+ {
+  "nombre": "FARMACIAS COMUNITARIAS",
+  "tipo": "mercado",
+  "lat": -0.2363374,
+  "lon": -78.4848467
+ },
+ {
+  "nombre": "Mercado Artesanal del Sur",
+  "tipo": "mercado",
+  "lat": -0.2460196,
+  "lon": -78.51796630194647
+ },
+ {
+  "nombre": "Mercado Cerrado El Turismo",
+  "tipo": "mercado",
+  "lat": -0.32703079999999995,
+  "lon": -78.44910974110289
+ },
+ {
+  "nombre": "Mercado Alangasí",
+  "tipo": "mercado",
+  "lat": -0.3076295,
+  "lon": -78.41644828313628
+ },
+ {
+  "nombre": "Mercado Municipal de Chimbacalle",
+  "tipo": "mercado",
+  "lat": -0.2403204,
+  "lon": -78.51403062936788
+ },
+ {
+  "nombre": "Iglesia de Betania",
+  "tipo": "iglesia o templo",
+  "lat": -0.3085418,
+  "lon": -78.4376247
+ },
+ {
+  "nombre": "Cementerio de Sangolquí",
+  "tipo": "iglesia o templo",
+  "lat": -0.3379978,
+  "lon": -78.4531287
+ },
+ {
+  "nombre": "Iglesia Cristiana Verbo EL valle",
+  "tipo": "iglesia o templo",
+  "lat": -0.2749494,
+  "lon": -78.4891173
+ },
+ {
+  "nombre": "Iglesia Episcopal Reconciliación",
+  "tipo": "iglesia o templo",
+  "lat": -0.2385756,
+  "lon": -78.5148301
+ },
+ {
+  "nombre": "MINISTERIO CRISTIANO FUEGO SANTO",
+  "tipo": "iglesia o templo",
+  "lat": -0.2522294,
+  "lon": -78.5059731
+ },
+ {
+  "nombre": "Iglesia Bautista Jesus Es El Senior",
+  "tipo": "iglesia o templo",
+  "lat": -0.2541157,
+  "lon": -78.5106671
+ },
+ {
+  "nombre": "Universal",
+  "tipo": "iglesia o templo",
+  "lat": -0.2994342,
+  "lon": -78.4592331
+ },
+ {
+  "nombre": "CENTRO CRISTIANO INTERNACIONAL JOSUE",
+  "tipo": "iglesia o templo",
+  "lat": -0.2489172,
+  "lon": -78.5169499
+ },
+ {
+  "nombre": "Iglesia Adventista del Séptimo Día",
+  "tipo": "iglesia o templo",
+  "lat": -0.3060844,
+  "lon": -78.4496475
+ },
+ {
+  "nombre": "Viña del Valle Iglesia de Dios",
+  "tipo": "iglesia o templo",
+  "lat": -0.3042357,
+  "lon": -78.4785154
+ },
+ {
+  "nombre": "Iglesia de Dios La Cruz del Valle",
+  "tipo": "iglesia o templo",
+  "lat": -0.3381316,
+  "lon": -78.4450389
+ },
+ {
+  "nombre": "Iglesia Monte Sión",
+  "tipo": "iglesia o templo",
+  "lat": -0.328659,
+  "lon": -78.4726906
+ },
+ {
+  "nombre": "Gnosis",
+  "tipo": "iglesia o templo",
+  "lat": -0.3260451,
+  "lon": -78.4467074
+ },
+ {
+  "nombre": "Capilla Católica de La Cruz del Ilaló",
+  "tipo": "iglesia o templo",
+  "lat": -0.2836142,
+  "lon": -78.4370011
+ },
+ {
+  "nombre": "Salón del Reino de los Testigos de Jehová",
+  "tipo": "iglesia o templo",
+  "lat": -0.2596244,
+  "lon": -78.4513498
+ },
+ {
+  "nombre": "Iglesia San Jose",
+  "tipo": "iglesia o templo",
+  "lat": -0.3101645,
+  "lon": -78.4669233
+ },
+ {
+  "nombre": "Iglesia Evangélica Apostólica del Nombre de Jesús - El Pedestal",
+  "tipo": "iglesia o templo",
+  "lat": -0.253405,
+  "lon": -78.5042652
+ },
+ {
+  "nombre": "Iglesia Evangélica Apostólica del Nombre de Jesús - Conocoto",
+  "tipo": "iglesia o templo",
+  "lat": -0.2881722,
+  "lon": -78.4750123
+ },
+ {
+  "nombre": "Iglesia Evangélica Apostólica del Nombre de Jesús - Sangolquí",
+  "tipo": "iglesia o templo",
+  "lat": -0.3358506,
+  "lon": -78.4410652
+ },
+ {
+  "nombre": "Iglesia Evangélica Apostólica del Nombre de Jesús - Guangopolo",
+  "tipo": "iglesia o templo",
+  "lat": -0.2569025,
+  "lon": -78.4515631
+ },
+ {
+  "nombre": "Iglesia Evangélica Apostólica del Nombre de Jesús - La Ferroviaria",
+  "tipo": "iglesia o templo",
+  "lat": -0.2540141,
+  "lon": -78.5162832
+ },
+ {
+  "nombre": "Congregación de la Providencia y de la I. C. - Casa Provincial",
+  "tipo": "iglesia o templo",
+  "lat": -0.2343887,
+  "lon": -78.5136268
+ },
+ {
+  "nombre": "Salón del Reino de los Testigos de Jehova",
+  "tipo": "iglesia o templo",
+  "lat": -0.3346578,
+  "lon": -78.4416572
+ },
+ {
+  "nombre": "Casa de Retiros María Stella Maris",
+  "tipo": "iglesia o templo",
+  "lat": -0.279776,
+  "lon": -78.4594537
+ },
+ {
+  "nombre": "Urbanización Profesores Escuela Politécnica Nacional",
+  "tipo": "iglesia o templo",
+  "lat": -0.3113532,
+  "lon": -78.4931932
+ },
+ {
+  "nombre": "Capilla Católica Señor de los Milagros - La Comuna",
+  "tipo": "iglesia o templo",
+  "lat": -0.2279383,
+  "lon": -78.4080266
+ },
+ {
+  "nombre": "Capilla Católica San Charbel - Divino Niño",
+  "tipo": "iglesia o templo",
+  "lat": -0.2289292,
+  "lon": -78.4866981
+ },
+ {
+  "nombre": "Iglesia Evangélica Apostólica del Nombre de Jesús",
+  "tipo": "iglesia o templo",
+  "lat": -0.2778826,
+  "lon": -78.5151629
+ },
+ {
+  "nombre": "Iglesia Católica San Martín de Porres - Ferroviaria Alta",
+  "tipo": "iglesia o templo",
+  "lat": -0.2601344,
+  "lon": -78.5136606
+ },
+ {
+  "nombre": "Iglesia Albornoz",
+  "tipo": "iglesia o templo",
+  "lat": -0.3497193,
+  "lon": -78.4371105
+ },
+ {
+  "nombre": "Iglesia Bautista \"Buen Pastor\"",
+  "tipo": "iglesia o templo",
+  "lat": -0.33344,
+  "lon": -78.4519526
+ },
+ {
+  "nombre": "Iglesia Alianza Los Chillos",
+  "tipo": "iglesia o templo",
+  "lat": -0.2930953,
+  "lon": -78.4495313
+ },
+ {
+  "nombre": "Iglesia Católica Santa Rita de Cascia - Conocoto",
+  "tipo": "iglesia o templo",
+  "lat": -0.3030156,
+  "lon": -78.476595
+ },
+ {
+  "nombre": "Iglesia Sagrado Corazón de Jesús - La Armenia",
+  "tipo": "iglesia o templo",
+  "lat": -0.2901191,
+  "lon": -78.4677079
+ },
+ {
+  "nombre": "Iglesia Católica San Miguel Febres Cordero de Selva Alegre",
+  "tipo": "iglesia o templo",
+  "lat": -0.3409719,
+  "lon": -78.4323643
+ },
+ {
+  "nombre": "Capilla Católica San Ramón Nonato - Mercedarios",
+  "tipo": "iglesia o templo",
+  "lat": -0.3285741,
+  "lon": -78.4896755
+ },
+ {
+  "nombre": "Iglesia Católica Santísima Trinidad de Guangopolo",
+  "tipo": "iglesia o templo",
+  "lat": -0.2583987,
+  "lon": -78.4517996
+ },
+ {
+  "nombre": "Iglesia Católica Nuestra Señora de La Medalla Milagrosa - Quito",
+  "tipo": "iglesia o templo",
+  "lat": -0.2417894,
+  "lon": -78.5085012
+ },
+ {
+  "nombre": "Capilla Católica Obrero Independiente",
+  "tipo": "iglesia o templo",
+  "lat": -0.2460345,
+  "lon": -78.4876487
+ },
+ {
+  "nombre": "Iglesia Católica Santa Teresita",
+  "tipo": "iglesia o templo",
+  "lat": -0.2633496,
+  "lon": -78.4996563
+ },
+ {
+  "nombre": "Iglesia Católica La Sagrada Familia - La Forestal",
+  "tipo": "iglesia o templo",
+  "lat": -0.2572618,
+  "lon": -78.5064755
+ },
+ {
+  "nombre": "Iglesia Católica Señor del Jardín",
+  "tipo": "iglesia o templo",
+  "lat": -0.3384355,
+  "lon": -78.4815961
+ },
+ {
+  "nombre": "Iglesia Católica Virgen Peregrina de Puengasí",
+  "tipo": "iglesia o templo",
+  "lat": -0.2441388,
+  "lon": -78.4967599
+ },
+ {
+  "nombre": "Iglesia Católica Virgen del Rosario - Balcón del Valle",
+  "tipo": "iglesia o templo",
+  "lat": -0.2564858,
+  "lon": -78.4913049
+ },
+ {
+  "nombre": "Iglesia Católica Sagrada Familia",
+  "tipo": "iglesia o templo",
+  "lat": -0.2459555,
+  "lon": -78.4909128
+ },
+ {
+  "nombre": "Capilla Católica Madre de la Santa Esperanza",
+  "tipo": "iglesia o templo",
+  "lat": -0.306123,
+  "lon": -78.468135
+ },
+ {
+  "nombre": "Iglesia Católica San Juan de Conocoto",
+  "tipo": "iglesia o templo",
+  "lat": -0.301974,
+  "lon": -78.4902304
+ },
+ {
+  "nombre": "Iglesia Católica del Monasterio de la Sagrada Familia",
+  "tipo": "iglesia o templo",
+  "lat": -0.2890741,
+  "lon": -78.4539413
+ },
+ {
+  "nombre": "Iglesia Cristiana Verbo Valle",
+  "tipo": "iglesia o templo",
+  "lat": -0.2790645,
+  "lon": -78.4809938
+ },
+ {
+  "nombre": "El Buen Pastor de La Recoleta",
+  "tipo": "iglesia o templo",
+  "lat": -0.2317535,
+  "lon": -78.5133409
+ },
+ {
+  "nombre": "Capilla Católica de San Francisco",
+  "tipo": "iglesia o templo",
+  "lat": -0.3291156,
+  "lon": -78.4480468
+ },
+ {
+  "nombre": "Iglesia Católica Santa Ana | Quito",
+  "tipo": "iglesia o templo",
+  "lat": -0.2398155,
+  "lon": -78.5210993
+ },
+ {
+  "nombre": "Iglesia Católica San Juan Bautista de La Armenia",
+  "tipo": "iglesia o templo",
+  "lat": -0.2699868,
+  "lon": -78.4632751
+ },
+ {
+  "nombre": "Capilla Católica María Stella Maris - Seminario Misionero Latino Americano",
+  "tipo": "iglesia o templo",
+  "lat": -0.2798774,
+  "lon": -78.4591675
+ },
+ {
+  "nombre": "Iglesia Católica Cristo Salvador",
+  "tipo": "iglesia o templo",
+  "lat": -0.2507502,
+  "lon": -78.5176849
+ },
+ {
+  "nombre": "FORTALEZA DIVINA",
+  "tipo": "iglesia o templo",
+  "lat": -0.2381599,
+  "lon": -78.5212382
+ },
+ {
+  "nombre": "Iglesia Católica Santo Domingo Savio | Tola Baja",
+  "tipo": "iglesia o templo",
+  "lat": -0.2275514,
+  "lon": -78.5006409
+ },
+ {
+  "nombre": "Iglesia Católica San José de Monjas | Quito",
+  "tipo": "iglesia o templo",
+  "lat": -0.2322936,
+  "lon": -78.4934158
+ },
+ {
+  "nombre": "Iglesia Católica Nuestra Señora de los Dolores | Quito",
+  "tipo": "iglesia o templo",
+  "lat": -0.2758494,
+  "lon": -78.4709015
+ },
+ {
+  "nombre": "Capilla Católica Virgen del Cisne",
+  "tipo": "iglesia o templo",
+  "lat": -0.2403735,
+  "lon": -78.4815359
+ },
+ {
+  "nombre": "Iglesia Católica de La Divina Misericordia",
+  "tipo": "iglesia o templo",
+  "lat": -0.2388298,
+  "lon": -78.4880125
+ },
+ {
+  "nombre": "Iglesia Católica San Pedro Apóstol - Luluncoto",
+  "tipo": "iglesia o templo",
+  "lat": -0.2329551,
+  "lon": -78.5073166
+ },
+ {
+  "nombre": "Capilla Católica Nuestra Señora de La Asunción - Forestal Media",
+  "tipo": "iglesia o templo",
+  "lat": -0.253101,
+  "lon": -78.5087585
+ },
+ {
+  "nombre": "Capilla Católica San Patricio",
+  "tipo": "iglesia o templo",
+  "lat": -0.2538096,
+  "lon": -78.5027237
+ },
+ {
+  "nombre": "Casa de daya :p",
+  "tipo": "iglesia o templo",
+  "lat": -0.3150277,
+  "lon": -78.4397294
+ },
+ {
+  "nombre": "Iglesia Virgen Del Quinche",
+  "tipo": "iglesia o templo",
+  "lat": -0.2992676,
+  "lon": -78.5193409
+ },
+ {
+  "nombre": "es una iglesia católica",
+  "tipo": "iglesia o templo",
+  "lat": -0.323695,
+  "lon": -78.4167993
+ },
+ {
+  "nombre": "Iglesia Católica Señor de la Misericordia de Rumiloma",
+  "tipo": "iglesia o templo",
+  "lat": -0.3302495,
+  "lon": -78.47712801008893
+ },
+ {
+  "nombre": "Basílica Católica de San Pedro de Conocoto",
+  "tipo": "iglesia o templo",
+  "lat": -0.2925931,
+  "lon": -78.47804676839425
+ },
+ {
+  "nombre": "Iglesia Católica El Señor de los Puentes - Capelo",
+  "tipo": "iglesia o templo",
+  "lat": -0.30818155,
+  "lon": -78.45560024954715
+ },
+ {
+  "nombre": "Iglesia Católica San Pedro de Taboada",
+  "tipo": "iglesia o templo",
+  "lat": -0.3206787,
+  "lon": -78.46170301245874
+ },
+ {
+  "nombre": "Iglesia Católica Matriz San Juan Bautista de Sangolquí",
+  "tipo": "iglesia o templo",
+  "lat": -0.32894690000000004,
+  "lon": -78.44773601857378
+ },
+ {
+  "nombre": "Iglesia Católica Parroquial Juan Pablo II",
+  "tipo": "iglesia o templo",
+  "lat": -0.22826295,
+  "lon": -78.4837036497364
+ },
+ {
+  "nombre": "Iglesia Católica Matriz Santo Tomás de Aquino - Alangasí",
+  "tipo": "iglesia o templo",
+  "lat": -0.30842005,
+  "lon": -78.41456313705987
+ },
+ {
+  "nombre": "Iglesia Católica Nuestra Señora de La Merced del Valle",
+  "tipo": "iglesia o templo",
+  "lat": -0.29223655000000004,
+  "lon": -78.40017424999999
+ },
+ {
+  "nombre": "Iglesia Católica Patrimonial de San Bartolomé de Lumbisí",
+  "tipo": "iglesia o templo",
+  "lat": -0.232285,
+  "lon": -78.44829710699554
+ },
+ {
+  "nombre": "Iglesia del Barco / La Ferroviaria",
+  "tipo": "iglesia o templo",
+  "lat": -0.2574242,
+  "lon": -78.51720176112451
+ },
+ {
+  "nombre": "Salon del Reino Testigos de Jehová Lumbisi",
+  "tipo": "iglesia o templo",
+  "lat": -0.2275885,
+  "lon": -78.44824463507973
+ },
+ {
+  "nombre": "Salon del Reino Testigos de Jehová Miravalle Jardin del Valle",
+  "tipo": "iglesia o templo",
+  "lat": -0.23301070000000002,
+  "lon": -78.48309694531392
+ },
+ {
+  "nombre": "Salon del Reino Testigos de Jehová Puengasí Balcon del Valle",
+  "tipo": "iglesia o templo",
+  "lat": -0.24492324999999998,
+  "lon": -78.49368355
+ },
+ {
+  "nombre": "Salon del Reino de los Testigos de Jehová Chiriyacu Mexico",
+  "tipo": "iglesia o templo",
+  "lat": -0.24155264999999998,
+  "lon": -78.51437905005002
+ },
+ {
+  "nombre": "Salón del Reino Testigos de Jehová Central Noroeste Sur",
+  "tipo": "iglesia o templo",
+  "lat": -0.30250505000000005,
+  "lon": -78.48172957113701
+ },
+ {
+  "nombre": "Salón del Reino Testigos de Jehová Alangasí Merced",
+  "tipo": "iglesia o templo",
+  "lat": -0.3034398,
+  "lon": -78.41768787216387
+ },
+ {
+  "nombre": "Iglesia Católica San Pablo Apóstol - El Barco",
+  "tipo": "iglesia o templo",
+  "lat": -0.25739124999999996,
+  "lon": -78.51962196711656
+ },
+ {
+  "nombre": "Iglesia Adventista",
+  "tipo": "iglesia o templo",
+  "lat": -0.22980325000000001,
+  "lon": -78.50127121057363
+ },
+ {
+  "nombre": "Iglesia Cristiana Lluvias De Bendición",
+  "tipo": "iglesia o templo",
+  "lat": -0.24751384999999998,
+  "lon": -78.5079689
+ },
+ {
+  "nombre": "Iglesia Católica Matriz San Pedro de El Tingo",
+  "tipo": "iglesia o templo",
+  "lat": -0.28545575,
+  "lon": -78.44108064194052
+ },
+ {
+  "nombre": "Iglesia Ven",
+  "tipo": "iglesia o templo",
+  "lat": -0.28706675,
+  "lon": -78.44184243337492
+ },
+ {
+  "nombre": "Iglesia de los Santos de los Últimos Días",
+  "tipo": "iglesia o templo",
+  "lat": -0.26497455000000003,
+  "lon": -78.4878265
+ },
+ {
+  "nombre": "Capilla Católica San José - Custodio del Redentor",
+  "tipo": "iglesia o templo",
+  "lat": -0.3013111,
+  "lon": -78.45690511999817
+ },
+ {
+  "nombre": "Iglesia Católica San Gabriel de Los Chillos",
+  "tipo": "iglesia o templo",
+  "lat": -0.2918845,
+  "lon": -78.45683808941467
+ },
+ {
+  "nombre": "Monasterio de la Sagrada Familia",
+  "tipo": "iglesia o templo",
+  "lat": -0.28910445,
+  "lon": -78.4538612962305
+ },
+ {
+  "nombre": "Salon del Reino Testigos de Jehová La Armenia - Laureles",
+  "tipo": "iglesia o templo",
+  "lat": -0.28092914999999996,
+  "lon": -78.466315456416
+ },
+ {
+  "nombre": "Capilla Católica San José",
+  "tipo": "iglesia o templo",
+  "lat": -0.31162235,
+  "lon": -78.47262993203782
+ },
+ {
+  "nombre": "Iglesia Evangélica San José de Conocoto",
+  "tipo": "iglesia o templo",
+  "lat": -0.31245065,
+  "lon": -78.47302199664355
+ },
+ {
+  "nombre": "Iglesia Evangelica El Pan de Vida",
+  "tipo": "iglesia o templo",
+  "lat": -0.322921,
+  "lon": -78.47449705615469
+ },
+ {
+  "nombre": "Iglesia Católica La Inmaculada de Fajardo",
+  "tipo": "iglesia o templo",
+  "lat": -0.3359889,
+  "lon": -78.47149663041743
+ },
+ {
+  "nombre": "Congregación Padres Pasionistas Ecuador",
+  "tipo": "iglesia o templo",
+  "lat": -0.3057082,
+  "lon": -78.468546575
+ },
+ {
+  "nombre": "Iglesia Bautista Victoria en Cristo",
+  "tipo": "iglesia o templo",
+  "lat": -0.3266068,
+  "lon": -78.46256902190814
+ },
+ {
+  "nombre": "Iglesia Bíblica Bautista",
+  "tipo": "iglesia o templo",
+  "lat": -0.30045334999999995,
+  "lon": -78.4402805
+ },
+ {
+  "nombre": "Iglesia Católica Señor de la Buena Esperanza - Villaflora",
+  "tipo": "iglesia o templo",
+  "lat": -0.24449005000000001,
+  "lon": -78.51945582134383
+ },
+ {
+  "nombre": "Iglesia Católica",
+  "tipo": "iglesia o templo",
+  "lat": -0.3362655,
+  "lon": -78.45167133513698
+ },
+ {
+  "nombre": "Capilla Católica de San Juan Loma",
+  "tipo": "iglesia o templo",
+  "lat": -0.3018507,
+  "lon": -78.41813535461269
+ },
+ {
+  "nombre": "Santuario Católico de Schönstatt - Alangasí",
+  "tipo": "iglesia o templo",
+  "lat": -0.3016616,
+  "lon": -78.41118480457172
+ },
+ {
+  "nombre": "Iglesia Adventista del Stéipmo Día",
+  "tipo": "iglesia o templo",
+  "lat": -0.22809875000000002,
+  "lon": -78.50770491400215
+ },
+ {
+  "nombre": "Iglesia Católica Corpus Cristi, Quito",
+  "tipo": "iglesia o templo",
+  "lat": -0.230462,
+  "lon": -78.50782116775704
+ },
+ {
+  "nombre": "Santuario Católico de El Señor de la Justicia - Parroquia San Sebastián",
+  "tipo": "iglesia o templo",
+  "lat": -0.22912305,
+  "lon": -78.51345705267653
+ },
+ {
+  "nombre": "Iglesia Católica San Juan Apóstol y Evangelista - Chimbacalle",
+  "tipo": "iglesia o templo",
+  "lat": -0.24028335,
+  "lon": -78.51439250537587
+ },
+ {
+  "nombre": "Iglesia Católica de Santa Faz | La Tola",
+  "tipo": "iglesia o templo",
+  "lat": -0.22758915,
+  "lon": -78.503845775
+ },
+ {
+  "nombre": "Iglesia Católica San Bartolomé de Lumbisí",
+  "tipo": "iglesia o templo",
+  "lat": -0.23141925000000002,
+  "lon": -78.44996170358942
+ },
+ {
+  "nombre": "Iglesia de Jesuscristo y los Santos de los últimos días",
+  "tipo": "iglesia o templo",
+  "lat": -0.30118675,
+  "lon": -78.478840997606
+ },
+ {
+  "nombre": "Iglesia católica matriz de san Juan Bautista de Sangolquí",
+  "tipo": "iglesia o templo",
+  "lat": -0.32899535,
+  "lon": -78.44767431946522
+ },
+ {
+  "nombre": "Kingdom Hall of Jehovah's Witnesses",
+  "tipo": "iglesia o templo",
+  "lat": -0.32727195,
+  "lon": -78.45730215007862
+ },
+ {
+  "nombre": "Escuela Velasco Ibarra",
+  "tipo": "escuela o colegio",
+  "lat": -0.2545823,
+  "lon": -78.5157492
+ },
+ {
+  "nombre": "Humberto Vacas Gómez",
+  "tipo": "escuela o colegio",
+  "lat": -0.2430781,
+  "lon": -78.4969035
+ },
+ {
+  "nombre": "Escuela Manuel J. Calle / Otto Arosemena Gomez",
+  "tipo": "escuela o colegio",
+  "lat": -0.2535777,
+  "lon": -78.5167879
+ },
+ {
+  "nombre": "Unidad Educativa Maria Mazarello",
+  "tipo": "escuela o colegio",
+  "lat": -0.2588598,
+  "lon": -78.5196892
+ },
+ {
+  "nombre": "Colegio Jacinto Jijón y Caamaño",
+  "tipo": "escuela o colegio",
+  "lat": -0.3378899,
+  "lon": -78.4384316
+ },
+ {
+  "nombre": "Colegio Juan de Salinas",
+  "tipo": "escuela o colegio",
+  "lat": -0.3366181,
+  "lon": -78.4381863
+ },
+ {
+  "nombre": "Liceo Naval Quito",
+  "tipo": "escuela o colegio",
+  "lat": -0.2989738,
+  "lon": -78.462957
+ },
+ {
+  "nombre": "Colegio Miguel Angel Zambrano",
+  "tipo": "escuela o colegio",
+  "lat": -0.2527823,
+  "lon": -78.4926694
+ },
+ {
+  "nombre": "Saint Dominique School",
+  "tipo": "escuela o colegio",
+  "lat": -0.2787508,
+  "lon": -78.4624286
+ },
+ {
+  "nombre": "escuela Jorge mantilla Ortega",
+  "tipo": "escuela o colegio",
+  "lat": -0.2717873,
+  "lon": -78.5181606
+ },
+ {
+  "nombre": "Escuela Fiscal Mixta \"Reino de Quito\"",
+  "tipo": "escuela o colegio",
+  "lat": -0.2279155,
+  "lon": -78.5154515
+ },
+ {
+  "nombre": "Centro Educativo Khipu",
+  "tipo": "escuela o colegio",
+  "lat": -0.2346928,
+  "lon": -78.4904382
+ },
+ {
+  "nombre": "Iron Men Gym",
+  "tipo": "escuela o colegio",
+  "lat": -0.3307259,
+  "lon": -78.4464952
+ },
+ {
+  "nombre": "Kuna escuela canina",
+  "tipo": "escuela o colegio",
+  "lat": -0.29254,
+  "lon": -78.4281846
+ },
+ {
+  "nombre": "ESCUELA RAMON ORTEGA",
+  "tipo": "escuela o colegio",
+  "lat": -0.3458026,
+  "lon": -78.4297151
+ },
+ {
+  "nombre": "Dr. Miguel Angel Zambrano",
+  "tipo": "escuela o colegio",
+  "lat": -0.2529177,
+  "lon": -78.492759
+ },
+ {
+  "nombre": "Escuela Lucila Santos de Arrosemena",
+  "tipo": "escuela o colegio",
+  "lat": -0.2465773,
+  "lon": -78.4832736
+ },
+ {
+  "nombre": "Colegio José Ricardo Chiriboga Villagómez",
+  "tipo": "escuela o colegio",
+  "lat": -0.2416314,
+  "lon": -78.5101228
+ },
+ {
+  "nombre": "Alfombras",
+  "tipo": "escuela o colegio",
+  "lat": -0.30963,
+  "lon": -78.4521918
+ },
+ {
+  "nombre": "Escuela Marques de Selva alegre",
+  "tipo": "escuela o colegio",
+  "lat": -0.3431205,
+  "lon": -78.4398429
+ },
+ {
+  "nombre": "Liceo Naval",
+  "tipo": "escuela o colegio",
+  "lat": -0.2969022,
+  "lon": -78.464308
+ },
+ {
+  "nombre": "Unidad Educativa José María Vèlaz",
+  "tipo": "escuela o colegio",
+  "lat": -0.2510732,
+  "lon": -78.5167172
+ },
+ {
+  "nombre": "Colegio Traqui",
+  "tipo": "escuela o colegio",
+  "lat": -0.250029,
+  "lon": -78.5171574
+ },
+ {
+  "nombre": "EMAUS Fe y Alegría",
+  "tipo": "escuela o colegio",
+  "lat": -0.2433602,
+  "lon": -78.5054504
+ },
+ {
+  "nombre": "Unidad Educativa Atlantis del Valle",
+  "tipo": "escuela o colegio",
+  "lat": -0.2992023,
+  "lon": -78.4796556
+ },
+ {
+  "nombre": "Laboratorios de Electrónica",
+  "tipo": "escuela o colegio",
+  "lat": -0.3124543,
+  "lon": -78.4460191
+ },
+ {
+  "nombre": "Escuela Fiscal Jesús María Yépez",
+  "tipo": "escuela o colegio",
+  "lat": -0.2342035,
+  "lon": -78.5069653
+ },
+ {
+  "nombre": "Nuestra Señora de Fatima",
+  "tipo": "escuela o colegio",
+  "lat": -0.2410568,
+  "lon": -78.5160993
+ },
+ {
+  "nombre": "Taller Infantil Grandir",
+  "tipo": "escuela o colegio",
+  "lat": -0.3068948,
+  "lon": -78.4580901
+ },
+ {
+  "nombre": "Colegio Pensionado Tarqui",
+  "tipo": "escuela o colegio",
+  "lat": -0.2388729,
+  "lon": -78.5221431
+ },
+ {
+  "nombre": "José María Velaz",
+  "tipo": "escuela o colegio",
+  "lat": -0.2512651,
+  "lon": -78.5166765
+ },
+ {
+  "nombre": "Jorge Escudero Moscoso",
+  "tipo": "escuela o colegio",
+  "lat": -0.2471002,
+  "lon": -78.5126776
+ },
+ {
+  "nombre": "10 de Agosto",
+  "tipo": "escuela o colegio",
+  "lat": -0.2286432,
+  "lon": -78.5131705
+ },
+ {
+  "nombre": "República del Brasil",
+  "tipo": "escuela o colegio",
+  "lat": -0.238691,
+  "lon": -78.516528
+ },
+ {
+  "nombre": "Estados Unidos de Norteamérica",
+  "tipo": "escuela o colegio",
+  "lat": -0.2477133,
+  "lon": -78.521554
+ },
+ {
+  "nombre": "Patronato Nacional del Niño",
+  "tipo": "escuela o colegio",
+  "lat": -0.2848498,
+  "lon": -78.4775217
+ },
+ {
+  "nombre": "Unidad Educativa Johann Strauss",
+  "tipo": "escuela o colegio",
+  "lat": -0.2606832,
+  "lon": -78.520291
+ },
+ {
+  "nombre": "República de Alemania",
+  "tipo": "escuela o colegio",
+  "lat": -0.2286938,
+  "lon": -78.5009347
+ },
+ {
+  "nombre": "María Montessori",
+  "tipo": "escuela o colegio",
+  "lat": -0.2278918,
+  "lon": -78.5097757
+ },
+ {
+  "nombre": "Centro de Educación Inicial BETEL",
+  "tipo": "escuela o colegio",
+  "lat": -0.2285415,
+  "lon": -78.4812489
+ },
+ {
+  "nombre": "Star King School",
+  "tipo": "escuela o colegio",
+  "lat": -0.2673579,
+  "lon": -78.4734316
+ },
+ {
+  "nombre": "María Angélica",
+  "tipo": "escuela o colegio",
+  "lat": -0.2522463,
+  "lon": -78.5090847
+ },
+ {
+  "nombre": "Telmo Hidalgo Díaz",
+  "tipo": "escuela o colegio",
+  "lat": -0.3300328,
+  "lon": -78.4688349
+ },
+ {
+  "nombre": "Unidad educativa San Rafael",
+  "tipo": "escuela o colegio",
+  "lat": -0.3064823,
+  "lon": -78.454639
+ },
+ {
+  "nombre": "Centro de Educación basica fiscal Leopoldo Mercado",
+  "tipo": "escuela o colegio",
+  "lat": -0.3292642,
+  "lon": -78.444426
+ },
+ {
+  "nombre": "Escuela Fe y Alegria",
+  "tipo": "escuela o colegio",
+  "lat": -0.3073153,
+  "lon": -78.3982766
+ },
+ {
+  "nombre": "Escuela Educativa Cristiana Azriel",
+  "tipo": "escuela o colegio",
+  "lat": -0.2850828,
+  "lon": -78.4398454
+ },
+ {
+  "nombre": "Colegio Luis A. Martínez",
+  "tipo": "escuela o colegio",
+  "lat": -0.3110784,
+  "lon": -78.4525082
+ },
+ {
+  "nombre": "Escuela Las Gavillas",
+  "tipo": "escuela o colegio",
+  "lat": -0.3251802,
+  "lon": -78.4199702
+ },
+ {
+  "nombre": "Charlotte English",
+  "tipo": "escuela o colegio",
+  "lat": -0.2965759,
+  "lon": -78.4599765
+ },
+ {
+  "nombre": "frayjodocokike",
+  "tipo": "escuela o colegio",
+  "lat": -0.2321057,
+  "lon": -78.4480144
+ },
+ {
+  "nombre": "Centro Infantil Divino El Niño",
+  "tipo": "escuela o colegio",
+  "lat": -0.34579265,
+  "lon": -78.46983681022206
+ },
+ {
+  "nombre": "Tarqui",
+  "tipo": "escuela o colegio",
+  "lat": -0.2510709,
+  "lon": -78.51717666049831
+ },
+ {
+  "nombre": "Colegio UNE",
+  "tipo": "escuela o colegio",
+  "lat": -0.24431429999999998,
+  "lon": -78.5036730247613
+ },
+ {
+  "nombre": "Manuel Cordova Galarza",
+  "tipo": "escuela o colegio",
+  "lat": -0.2433475,
+  "lon": -78.51923676785955
+ },
+ {
+  "nombre": "Colegio Quito",
+  "tipo": "escuela o colegio",
+  "lat": -0.2365896,
+  "lon": -78.5151401493212
+ },
+ {
+  "nombre": "Escuela 2 Tía Luli",
+  "tipo": "escuela o colegio",
+  "lat": -0.24073984999999998,
+  "lon": -78.48664239403672
+ },
+ {
+  "nombre": "Colegio La Salle",
+  "tipo": "escuela o colegio",
+  "lat": -0.3144785,
+  "lon": -78.48563530154345
+ },
+ {
+  "nombre": "Edmundo de Amicis",
+  "tipo": "escuela o colegio",
+  "lat": -0.2342823,
+  "lon": -78.52300685078099
+ },
+ {
+  "nombre": "Colegio Liceo Cristiano Henry Davis",
+  "tipo": "escuela o colegio",
+  "lat": -0.28335245,
+  "lon": -78.47987052598194
+ },
+ {
+  "nombre": "Escuela Amable Aráuz",
+  "tipo": "escuela o colegio",
+  "lat": -0.29159225,
+  "lon": -78.47873577367494
+ },
+ {
+  "nombre": "Escuela Abelardo Flores",
+  "tipo": "escuela o colegio",
+  "lat": -0.290589,
+  "lon": -78.47798137656793
+ },
+ {
+  "nombre": "Colegio Pachamama",
+  "tipo": "escuela o colegio",
+  "lat": -0.23198439999999998,
+  "lon": -78.39751377375201
+ },
+ {
+  "nombre": "Gutenberg Schule",
+  "tipo": "escuela o colegio",
+  "lat": -0.32002295000000003,
+  "lon": -78.4712711552709
+ },
+ {
+  "nombre": "Unidad Educativa San Vicente de Paúl",
+  "tipo": "escuela o colegio",
+  "lat": -0.28964275,
+  "lon": -78.4752634738166
+ },
+ {
+  "nombre": "Colegio Tecnico Latinoamericano",
+  "tipo": "escuela o colegio",
+  "lat": -0.22732315,
+  "lon": -78.44834058748648
+ },
+ {
+  "nombre": "San Luis Gonzaga",
+  "tipo": "escuela o colegio",
+  "lat": -0.27298449999999996,
+  "lon": -78.45602617817369
+ },
+ {
+  "nombre": "Colegio Vicente Rocafuerte",
+  "tipo": "escuela o colegio",
+  "lat": -0.262463,
+  "lon": -78.51602335173472
+ },
+ {
+  "nombre": "Escuela Jorge Washington",
+  "tipo": "escuela o colegio",
+  "lat": -0.2288211,
+  "lon": -78.50944330036204
+ },
+ {
+  "nombre": "Centro de Educación Inicial \"República de Guatemala\"",
+  "tipo": "escuela o colegio",
+  "lat": -0.24511100000000002,
+  "lon": -78.51750111735578
+ },
+ {
+  "nombre": "Centro Educativo Integral Los Arrayanes",
+  "tipo": "escuela o colegio",
+  "lat": -0.24611795,
+  "lon": -78.5114786484867
+ },
+ {
+  "nombre": "Franz Schubert School",
+  "tipo": "escuela o colegio",
+  "lat": -0.2777639,
+  "lon": -78.46589960452096
+ },
+ {
+  "nombre": "Saint Dominic School",
+  "tipo": "escuela o colegio",
+  "lat": -0.27982925000000003,
+  "lon": -78.46274574409127
+ },
+ {
+  "nombre": "Colegio Adventista Gedeon",
+  "tipo": "escuela o colegio",
+  "lat": -0.27950195,
+  "lon": -78.46041426054393
+ },
+ {
+  "nombre": "Las Américas del Valle",
+  "tipo": "escuela o colegio",
+  "lat": -0.28781860000000004,
+  "lon": -78.46762799546121
+ },
+ {
+  "nombre": "Marietta Veintimilla",
+  "tipo": "escuela o colegio",
+  "lat": -0.32737744999999996,
+  "lon": -78.44514849693545
+ },
+ {
+  "nombre": "Unidad Educativa Carlos Larco Hidaldo",
+  "tipo": "escuela o colegio",
+  "lat": -0.32785085,
+  "lon": -78.44555559917697
+ },
+ {
+  "nombre": "Unidad Educativa Dario Figueroa",
+  "tipo": "escuela o colegio",
+  "lat": -0.3307131,
+  "lon": -78.44352448845231
+ },
+ {
+  "nombre": "Centro de Educación Inicial Gotitas de Amor",
+  "tipo": "escuela o colegio",
+  "lat": -0.33116635,
+  "lon": -78.44322463310327
+ },
+ {
+  "nombre": "Colegio de Arquete",
+  "tipo": "escuela o colegio",
+  "lat": -0.33426975000000003,
+  "lon": -78.43982362031
+ },
+ {
+  "nombre": "Centro de Educación Inicial",
+  "tipo": "escuela o colegio",
+  "lat": -0.26349215000000004,
+  "lon": -78.48352075
+ },
+ {
+  "nombre": "Colegio Particular Los Ilianzas",
+  "tipo": "escuela o colegio",
+  "lat": -0.2877373,
+  "lon": -78.45580019472641
+ },
+ {
+  "nombre": "Unidad Educativa Antares",
+  "tipo": "escuela o colegio",
+  "lat": -0.29527525,
+  "lon": -78.44640044426488
+ },
+ {
+  "nombre": "Unidad Educativa Cotogchoa",
+  "tipo": "escuela o colegio",
+  "lat": -0.32900415,
+  "lon": -78.42889592108364
+ },
+ {
+  "nombre": "Liceo Cristiano Mahanaym",
+  "tipo": "escuela o colegio",
+  "lat": -0.33470415,
+  "lon": -78.44396710232566
+ },
+ {
+  "nombre": "Unidad Educativa Franciscana La Inmaculada",
+  "tipo": "escuela o colegio",
+  "lat": -0.32823125,
+  "lon": -78.45077887781565
+ },
+ {
+  "nombre": "Unidad Educativa \"Dr. Telmo Hidalgo Díaz\"",
+  "tipo": "escuela o colegio",
+  "lat": -0.3319653,
+  "lon": -78.47160631298314
+ },
+ {
+  "nombre": "Centro Educativo Crecer Alangasí",
+  "tipo": "escuela o colegio",
+  "lat": -0.30786215,
+  "lon": -78.41721631675117
+ },
+ {
+  "nombre": "San Rafael",
+  "tipo": "escuela o colegio",
+  "lat": -0.30661035000000003,
+  "lon": -78.45502756743275
+ },
+ {
+  "nombre": "Academia Militar del Valle",
+  "tipo": "escuela o colegio",
+  "lat": -0.30368134999999996,
+  "lon": -78.46401644318021
+ },
+ {
+  "nombre": "Unidad Educativa San Estedan del Valle",
+  "tipo": "escuela o colegio",
+  "lat": -0.2991302,
+  "lon": -78.44181678574648
+ },
+ {
+  "nombre": "C.E. Rosario del Alcázar",
+  "tipo": "escuela o colegio",
+  "lat": -0.2925556,
+  "lon": -78.47881667871405
+ },
+ {
+  "nombre": "Mis Gotitas de Ternura",
+  "tipo": "escuela o colegio",
+  "lat": -0.2933941,
+  "lon": -78.47758855843813
+ },
+ {
+  "nombre": "Lucía Franco de Castro",
+  "tipo": "escuela o colegio",
+  "lat": -0.29159065,
+  "lon": -78.47650326981142
+ },
+ {
+  "nombre": "Escuela Permanente de Fútbol",
+  "tipo": "escuela o colegio",
+  "lat": -0.34293215,
+  "lon": -78.451009106611
+ },
+ {
+  "nombre": "Colegio Particular Andrew",
+  "tipo": "escuela o colegio",
+  "lat": -0.26099675,
+  "lon": -78.49487374782962
+ },
+ {
+  "nombre": "Escuela José Maria Velazco Ibarra",
+  "tipo": "escuela o colegio",
+  "lat": -0.2616119,
+  "lon": -78.45071130502703
+ },
+ {
+  "nombre": "EScuela mixta Marco Aurelio",
+  "tipo": "escuela o colegio",
+  "lat": -0.27826905,
+  "lon": -78.47601973038545
+ },
+ {
+  "nombre": "Unidad Educativa Pedro José Arteta",
+  "tipo": "escuela o colegio",
+  "lat": -0.2914394,
+  "lon": -78.40261327735783
+ },
+ {
+  "nombre": "Unidad Educativa Manuel Córdova Galarza",
+  "tipo": "escuela o colegio",
+  "lat": -0.34972855,
+  "lon": -78.41014088388707
+ },
+ {
+  "nombre": "Unidad Educativa \"Giovanni Antonio Farina\"",
+  "tipo": "escuela o colegio",
+  "lat": -0.29340435,
+  "lon": -78.46217384660149
+ },
+ {
+  "nombre": "Educación Multilingue y Desarrollo del Individuo",
+  "tipo": "escuela o colegio",
+  "lat": -0.30050895,
+  "lon": -78.42361487917317
+ },
+ {
+  "nombre": "UNIDAD EDUCATIVA liceo del valle",
+  "tipo": "escuela o colegio",
+  "lat": -0.3238769,
+  "lon": -78.4302255226547
+ },
+ {
+  "nombre": "Unidad Educativa Pérez Pallares",
+  "tipo": "escuela o colegio",
+  "lat": -0.24255775000000002,
+  "lon": -78.5177377906277
+ },
+ {
+  "nombre": "Academia Montebello",
+  "tipo": "escuela o colegio",
+  "lat": -0.2906013,
+  "lon": -78.42782370867263
+ },
+ {
+  "nombre": "Colegio María de Nazareth",
+  "tipo": "escuela o colegio",
+  "lat": -0.2327654,
+  "lon": -78.51072598312435
+ },
+ {
+  "nombre": "Escuela ángel de la Guarda",
+  "tipo": "escuela o colegio",
+  "lat": -0.2316618,
+  "lon": -78.51294910712045
+ },
+ {
+  "nombre": "Colegio Abdón Calderón",
+  "tipo": "escuela o colegio",
+  "lat": -0.23268840000000002,
+  "lon": -78.51419668507293
+ },
+ {
+  "nombre": "Unidad Educativa \"Angélico de Fiésole\"",
+  "tipo": "escuela o colegio",
+  "lat": -0.2977668,
+  "lon": -78.41362135857835
+ },
+ {
+  "nombre": "Colegio Particular Robert Aldrich",
+  "tipo": "escuela o colegio",
+  "lat": -0.3074266,
+  "lon": -78.41935884159506
+ },
+ {
+  "nombre": "Unidad Educativa María Edgeworth",
+  "tipo": "escuela o colegio",
+  "lat": -0.30700085,
+  "lon": -78.41557099987928
+ },
+ {
+  "nombre": "Escuela Fiscal Mixta Gral. Calicuchima",
+  "tipo": "escuela o colegio",
+  "lat": -0.3243028,
+  "lon": -78.41704658568574
+ },
+ {
+  "nombre": "Unidad Educativa Simon Bolivar",
+  "tipo": "escuela o colegio",
+  "lat": -0.2945482,
+  "lon": -78.42583550230228
+ },
+ {
+  "nombre": "Esc. Ovidio Decroly",
+  "tipo": "escuela o colegio",
+  "lat": -0.30974935000000003,
+  "lon": -78.41474885682501
+ },
+ {
+  "nombre": "Escuela Rafael Armijos Valdivieso",
+  "tipo": "escuela o colegio",
+  "lat": -0.3072429,
+  "lon": -78.43805069818164
+ },
+ {
+  "nombre": "Colegio Municipal Manuel Cabeza de Vaca",
+  "tipo": "escuela o colegio",
+  "lat": -0.30748695000000004,
+  "lon": -78.41427120720714
+ },
+ {
+  "nombre": "Escuela de Educación Básica Particular Mercedes de Jesús Molina Nº 2",
+  "tipo": "escuela o colegio",
+  "lat": -0.2927699,
+  "lon": -78.47785518146483
+ },
+ {
+  "nombre": "Unidad Educativa Leon N. Cooper",
+  "tipo": "escuela o colegio",
+  "lat": -0.29443485,
+  "lon": -78.45829374809021
+ },
+ {
+  "nombre": "Unidad Educativa Emile Jaques - Dalcroze",
+  "tipo": "escuela o colegio",
+  "lat": -0.29670595,
+  "lon": -78.45700444802307
+ },
+ {
+  "nombre": "Escuela Alejandro Andrade Coello",
+  "tipo": "escuela o colegio",
+  "lat": -0.28332864999999996,
+  "lon": -78.44194129271267
+ },
+ {
+  "nombre": "Escuela Teodoro Wolf",
+  "tipo": "escuela o colegio",
+  "lat": -0.30695725,
+  "lon": -78.41412750029136
+ },
+ {
+  "nombre": "Unidad Educativa Particular Angel Polibio Chaves",
+  "tipo": "escuela o colegio",
+  "lat": -0.28721915,
+  "lon": -78.44521155137171
+ },
+ {
+  "nombre": "Unidad Educativa Técnico Alangasí",
+  "tipo": "escuela o colegio",
+  "lat": -0.3062766,
+  "lon": -78.41618714258985
+ },
+ {
+  "nombre": "Escuela Fray Jodoco Ricke",
+  "tipo": "escuela o colegio",
+  "lat": -0.23210435,
+  "lon": -78.4481547464118
+ },
+ {
+  "nombre": "Colegio Pedro Echiverria Terán",
+  "tipo": "escuela o colegio",
+  "lat": -0.23030455,
+  "lon": -78.45379765585182
+ },
+ {
+  "nombre": "Centro Educativo Particular Marques de Selva Alegre",
+  "tipo": "escuela o colegio",
+  "lat": -0.34224675,
+  "lon": -78.43982629046647
+ },
+ {
+  "nombre": "Unidad Educativa \"Madre de la Divina Gracia \"",
+  "tipo": "escuela o colegio",
+  "lat": -0.3008352,
+  "lon": -78.45642251848966
+ },
+ {
+  "nombre": "Escuela Delia Ibarra de Velasco",
+  "tipo": "escuela o colegio",
+  "lat": -0.241954,
+  "lon": -78.51391671894197
+ },
+ {
+  "nombre": "INSTITUTO TECNOLÓGICO SUPERIOR GSSOT",
+  "tipo": "colegio",
+  "lat": -0.33832,
+  "lon": -78.450769
+ },
+ {
+  "nombre": "INSTITUTO TECNOLÓGICO SUPERIOR ISELAD",
+  "tipo": "colegio",
+  "lat": -0.2471187,
+  "lon": -78.5116066
+ },
+ {
+  "nombre": "INSTITUTO TECNOLÓGICO SUPERIOR RAUL PREBISCH",
+  "tipo": "colegio",
+  "lat": -0.291639,
+  "lon": -78.437056
+ },
+ {
+  "nombre": "INSTITUTO TECNOLÓGICO SUPERIOR RUMIÑAHUI",
+  "tipo": "colegio",
+  "lat": -0.3394,
+  "lon": -78.4401
+ },
+ {
+  "nombre": "Abdón Calderón",
+  "tipo": "colegio",
+  "lat": -0.2327874,
+  "lon": -78.5140358
+ },
+ {
+  "nombre": "Giordano Bruno",
+  "tipo": "colegio",
+  "lat": -0.2407908,
+  "lon": -78.5094827
+ },
+ {
+  "nombre": "Atlantis del Valle",
+  "tipo": "colegio",
+  "lat": -0.3010976,
+  "lon": -78.463525
+ },
+ {
+  "nombre": "COLEGIO TÉCNICO PICHINCHA",
+  "tipo": "colegio",
+  "lat": -0.286969,
+  "lon": -78.486158
+ },
+ {
+  "nombre": "Montufar",
+  "tipo": "colegio",
+  "lat": -0.2398034,
+  "lon": -78.50892317625008
+ },
+ {
+  "nombre": "Santa Maria Marzzarello",
+  "tipo": "colegio",
+  "lat": -0.2588437,
+  "lon": -78.51949061894635
+ },
+ {
+  "nombre": "Colegio Nacional Conocoto",
+  "tipo": "colegio",
+  "lat": -0.29973525,
+  "lon": -78.4731057661285
+ },
+ {
+  "nombre": "Instituto Tecnológico Superior Compu Sur",
+  "tipo": "colegio",
+  "lat": -0.2488089,
+  "lon": -78.52033780026541
+ },
+ {
+  "nombre": "Instituto Tecnológico Superior Ecuatoriano de Productividad",
+  "tipo": "colegio",
+  "lat": -0.3061739,
+  "lon": -78.47230306624931
+ },
+ {
+  "nombre": "Instituto Tecnológico Superior Quito Metropolitano",
+  "tipo": "colegio",
+  "lat": -0.22735655,
+  "lon": -78.49949815892225
+ },
+ {
+  "nombre": "Uide",
+  "tipo": "universidad",
+  "lat": -0.2468696,
+  "lon": -78.4726468
+ },
+ {
+  "nombre": "ESCUELA POLITECNICA DEL EJERCITO",
+  "tipo": "universidad",
+  "lat": -0.314536,
+  "lon": -78.443692
+ },
+ {
+  "nombre": "Universidad Internacional del Ecuador",
+  "tipo": "universidad",
+  "lat": -0.2469844,
+  "lon": -78.47256054169455
+ },
+ {
+  "nombre": "Universidad De Las Fuerzas Armadas",
+  "tipo": "universidad",
+  "lat": -0.31536005,
+  "lon": -78.44472845902183
+ },
+ {
+  "nombre": "Universidad Central Del Ecuador Campus Sur",
+  "tipo": "universidad",
+  "lat": -0.25728975,
+  "lon": -78.52285499999999
+ },
+ {
+  "nombre": "UMET",
+  "tipo": "universidad",
+  "lat": -0.2979206,
+  "lon": -78.45555958181572
+ },
+ {
+  "nombre": "Clínica Pablo Muñoz Vega",
+  "tipo": "hospital",
+  "lat": -0.2907692,
+  "lon": -78.4685186
+ },
+ {
+  "nombre": "Redux (Sur) Clínica Estetico (Quito, Ecuador)",
+  "tipo": "hospital",
+  "lat": -0.2470816,
+  "lon": -78.5229429
+ },
+ {
+  "nombre": "Clínica San Rafael",
+  "tipo": "hospital",
+  "lat": -0.305339,
+  "lon": -78.4556125
+ },
+ {
+  "nombre": "HOSPITAL IESS SANGOLQUI",
+  "tipo": "hospital",
+  "lat": -0.3366528,
+  "lon": -78.4416077
+ },
+ {
+  "nombre": "Centro de Salud Guangopolo",
+  "tipo": "hospital",
+  "lat": -0.2571245,
+  "lon": -78.4509061
+ },
+ {
+  "nombre": "Centro Medico San Luis",
+  "tipo": "hospital",
+  "lat": -0.2914013,
+  "lon": -78.4849105
+ },
+ {
+  "nombre": "Patronato San José",
+  "tipo": "hospital",
+  "lat": -0.2517931,
+  "lon": -78.5169514
+ },
+ {
+  "nombre": "Centro de Salud Ferroviaria Alta",
+  "tipo": "hospital",
+  "lat": -0.2588673,
+  "lon": -78.5115418
+ },
+ {
+  "nombre": "Sus-centro de Salud",
+  "tipo": "hospital",
+  "lat": -0.2739319,
+  "lon": -78.5151915
+ },
+ {
+  "nombre": "Centro de salud jardín del valke",
+  "tipo": "hospital",
+  "lat": -0.2282519,
+  "lon": -78.483947
+ },
+ {
+  "nombre": "Imagenes Dentales 2D",
+  "tipo": "hospital",
+  "lat": -0.3268442,
+  "lon": -78.4502647
+ },
+ {
+  "nombre": "centro de salud tipo A Puengasí 1",
+  "tipo": "hospital",
+  "lat": -0.2502383,
+  "lon": -78.4966049
+ },
+ {
+  "nombre": "Centro de Salud Obrero independiente",
+  "tipo": "hospital",
+  "lat": -0.24619565,
+  "lon": -78.49119535
+ },
+ {
+  "nombre": "Centro de Salud #4 Chimbacalle",
+  "tipo": "hospital",
+  "lat": -0.24469735,
+  "lon": -78.5136295
+ },
+ {
+  "nombre": "Centro de Rehabilitación Integral CONOCOTO",
+  "tipo": "hospital",
+  "lat": -0.28561519999999996,
+  "lon": -78.47936167905368
+ },
+ {
+  "nombre": "Hospital Básico Sangolquí",
+  "tipo": "hospital",
+  "lat": -0.3300122,
+  "lon": -78.44388525
+ },
+ {
+  "nombre": "Hospital Especializado Julio Endara",
+  "tipo": "hospital",
+  "lat": -0.2739818,
+  "lon": -78.4776583839002
+ },
+ {
+  "nombre": "manzana",
+  "tipo": "hospital",
+  "lat": -0.26865805,
+  "lon": -78.46253048560152
+ },
+ {
+  "nombre": "Fundación Virgen de la Merced",
+  "tipo": "hospital",
+  "lat": -0.31547605,
+  "lon": -78.45140063481222
+ },
+ {
+  "nombre": "Policlínico San Jorge",
+  "tipo": "hospital",
+  "lat": -0.3222676,
+  "lon": -78.4504093042824
+ },
+ {
+  "nombre": "Centro Oncológico VILLA HOGAR LA ESPERANZA",
+  "tipo": "hospital",
+  "lat": -0.3154937,
+  "lon": -78.45411777934522
+ },
+ {
+  "nombre": "Centro Salud Conocoto",
+  "tipo": "hospital",
+  "lat": -0.2918172,
+  "lon": -78.47462014345024
+ },
+ {
+  "nombre": "Hospital IESS Villaflora",
+  "tipo": "hospital",
+  "lat": -0.2464592,
+  "lon": -78.51902562986405
+ },
+ {
+  "nombre": "Centro de Salud Chiriyacu Bajo",
+  "tipo": "hospital",
+  "lat": -0.2484806,
+  "lon": -78.51237105140984
+ },
+ {
+  "nombre": "Veris San Luis",
+  "tipo": "hospital",
+  "lat": -0.3068355,
+  "lon": -78.45066167649475
+ },
+ {
+  "nombre": "Centro de Salud Villaflora",
+  "tipo": "centro de salud",
+  "lat": -0.2462682,
+  "lon": -78.5194966
+ },
+ {
+  "nombre": "Clínica Bolivar",
+  "tipo": "centro de salud",
+  "lat": -0.246091,
+  "lon": -78.5175365
+ },
+ {
+  "nombre": "Clínica Panamericana Consulta Externa",
+  "tipo": "centro de salud",
+  "lat": -0.2434689,
+  "lon": -78.5221839
+ },
+ {
+  "nombre": "Fresenius Medical Care",
+  "tipo": "centro de salud",
+  "lat": -0.2421438,
+  "lon": -78.518743
+ },
+ {
+  "nombre": "Centro Medico",
+  "tipo": "centro de salud",
+  "lat": -0.2488981,
+  "lon": -78.5173714
+ },
+ {
+  "nombre": "Laboratorio Clínico",
+  "tipo": "centro de salud",
+  "lat": -0.241988,
+  "lon": -78.5065299
+ },
+ {
+  "nombre": "Fundación Medica Dr. Carlos Mosquera B.",
+  "tipo": "centro de salud",
+  "lat": -0.2524552,
+  "lon": -78.5158891
+ },
+ {
+  "nombre": "San Marcos",
+  "tipo": "centro de salud",
+  "lat": -0.2455907,
+  "lon": -78.5102442
+ },
+ {
+  "nombre": "Consultorio Medico",
+  "tipo": "centro de salud",
+  "lat": -0.2428766,
+  "lon": -78.5125185
+ },
+ {
+  "nombre": "Dr. Carlos Cañizález",
+  "tipo": "centro de salud",
+  "lat": -0.2449264,
+  "lon": -78.5105471
+ },
+ {
+  "nombre": "Vita Salud",
+  "tipo": "centro de salud",
+  "lat": -0.3026591,
+  "lon": -78.455147
+ },
+ {
+  "nombre": "Centro De Rehabilitación",
+  "tipo": "centro de salud",
+  "lat": -0.2918963,
+  "lon": -78.4757804
+ },
+ {
+  "nombre": "Ginecólogo Obstetra",
+  "tipo": "centro de salud",
+  "lat": -0.2918055,
+  "lon": -78.4757331
+ },
+ {
+  "nombre": "CIS Dr. Ángel Dalmau G.",
+  "tipo": "centro de salud",
+  "lat": -0.2943479,
+  "lon": -78.477552
+ },
+ {
+  "nombre": "Grupo Médico San Rafael",
+  "tipo": "centro de salud",
+  "lat": -0.3193859,
+  "lon": -78.4501292
+ },
+ {
+  "nombre": "Consultorio Médico",
+  "tipo": "centro de salud",
+  "lat": -0.3035889,
+  "lon": -78.4566694
+ },
+ {
+  "nombre": "Eva Stylo's Unisex",
+  "tipo": "centro de salud",
+  "lat": -0.3082104,
+  "lon": -78.4155262
+ },
+ {
+  "nombre": "Consultorio Medico San Augustin",
+  "tipo": "centro de salud",
+  "lat": -0.3388862,
+  "lon": -78.445371
+ },
+ {
+  "nombre": "Yippymedic Asistencia en Salud",
+  "tipo": "centro de salud",
+  "lat": -0.3013345,
+  "lon": -78.460641
+ },
+ {
+  "nombre": "San Francisco",
+  "tipo": "centro de salud",
+  "lat": -0.3335527,
+  "lon": -78.4455539
+ },
+ {
+  "nombre": "Dejando Huella",
+  "tipo": "centro de salud",
+  "lat": -0.2980916,
+  "lon": -78.4208928
+ },
+ {
+  "nombre": "centro médico los chillos",
+  "tipo": "centro de salud",
+  "lat": -0.3307432,
+  "lon": -78.4510792
+ },
+ {
+  "nombre": "Central Médica Veris C.C. San Luis",
+  "tipo": "centro de salud",
+  "lat": -0.3084202,
+  "lon": -78.4500395
+ },
+ {
+  "nombre": "Centro de Salud \"El Tingo\"",
+  "tipo": "centro de salud",
+  "lat": -0.2859635,
+  "lon": -78.4400831
+ },
+ {
+  "nombre": "Club de leones",
+  "tipo": "centro de salud",
+  "lat": -0.2403439,
+  "lon": -78.5224502
+ },
+ {
+  "nombre": "Centro de Salud Luluncoto",
+  "tipo": "centro de salud",
+  "lat": -0.2328831,
+  "lon": -78.5077568
+ },
+ {
+  "nombre": "Centro de Salud Unión de Ciudadelas",
+  "tipo": "centro de salud",
+  "lat": -0.2420597,
+  "lon": -78.5054356
+ },
+ {
+  "nombre": "Nova Clínica del Valle",
+  "tipo": "centro de salud",
+  "lat": -0.3328207,
+  "lon": -78.4485907
+ },
+ {
+  "nombre": "Visión y Piel Clinica (Oftalmologia-Dermatologia)",
+  "tipo": "centro de salud",
+  "lat": -0.2471848,
+  "lon": -78.5221017
+ },
+ {
+  "nombre": "Consultorio Dental Ángel Bonifaz",
+  "tipo": "centro de salud",
+  "lat": -0.2644958,
+  "lon": -78.5224368
+ },
+ {
+  "nombre": "Dra. Belgia Guanocunga",
+  "tipo": "centro de salud",
+  "lat": -0.2540278,
+  "lon": -78.5052424
+ },
+ {
+  "nombre": "Laboratorio Clínico Yamont",
+  "tipo": "centro de salud",
+  "lat": -0.3264613,
+  "lon": -78.4479979
+ },
+ {
+  "nombre": "Centro de salud Pio XII",
+  "tipo": "centro de salud",
+  "lat": -0.2444317,
+  "lon": -78.5062149
+ },
+ {
+  "nombre": "Clinica de Osteoporosis",
+  "tipo": "centro de salud",
+  "lat": -0.2434489,
+  "lon": -78.5210417
+ },
+ {
+  "nombre": "Centro de salud El Tingo",
+  "tipo": "centro de salud",
+  "lat": -0.2857984,
+  "lon": -78.4400109
+ },
+ {
+  "nombre": "Centro de salud tipo A Ferroviaria baja",
+  "tipo": "centro de salud",
+  "lat": -0.2546791,
+  "lon": -78.5177735
+ },
+ {
+  "nombre": "Centro Medico La Paz",
+  "tipo": "centro de salud",
+  "lat": -0.2643081,
+  "lon": -78.475307
+ },
+ {
+  "nombre": "Centro Medico Pichincha",
+  "tipo": "centro de salud",
+  "lat": -0.2269657,
+  "lon": -78.50743199433745
+ },
+ {
+  "nombre": "Unidad Metropolitana de Salud Sur",
+  "tipo": "centro de salud",
+  "lat": -0.24594625,
+  "lon": -78.5197125715925
+ },
+ {
+  "nombre": "Clínica Panamericana",
+  "tipo": "centro de salud",
+  "lat": -0.2436501,
+  "lon": -78.52214365473532
+ },
+ {
+  "nombre": "Clínica El Recreo",
+  "tipo": "centro de salud",
+  "lat": -0.25941064999999996,
+  "lon": -78.52246789672932
+ },
+ {
+  "nombre": "Sistemas Medicos USFQ",
+  "tipo": "centro de salud",
+  "lat": -0.30052500000000004,
+  "lon": -78.46057119979437
+ },
+ {
+  "nombre": "Clínica Medic Valle",
+  "tipo": "centro de salud",
+  "lat": -0.30114915,
+  "lon": -78.45735008781502
+ },
+ {
+  "nombre": "Clínico Obstetrico",
+  "tipo": "centro de salud",
+  "lat": -0.32723345000000004,
+  "lon": -78.44611314563542
+ },
+ {
+  "nombre": "Centro Médico y de Fracturas",
+  "tipo": "centro de salud",
+  "lat": -0.3280474,
+  "lon": -78.44468455
+ },
+ {
+  "nombre": "Cruz Blanca",
+  "tipo": "centro de salud",
+  "lat": -0.30447029999999997,
+  "lon": -78.45065910732323
+ },
+ {
+  "nombre": "Med Lab",
+  "tipo": "centro de salud",
+  "lat": -0.2908671,
+  "lon": -78.47666559046297
+ },
+ {
+  "nombre": "Médica Física y Rehabilitación",
+  "tipo": "centro de salud",
+  "lat": -0.330737,
+  "lon": -78.44999076875733
+ },
+ {
+  "nombre": "Centro De Fisiterapia Deportiva Y Traumatologica",
+  "tipo": "centro de salud",
+  "lat": -0.29274405000000003,
+  "lon": -78.47720939999999
+ },
+ {
+  "nombre": "San Rafael Clínica",
+  "tipo": "centro de salud",
+  "lat": -0.30536055,
+  "lon": -78.45556855628364
+ },
+ {
+  "nombre": "Centro de Salud Alangasi",
+  "tipo": "centro de salud",
+  "lat": -0.30842595,
+  "lon": -78.41570970539831
+ },
+ {
+  "nombre": "Cerevec Medical",
+  "tipo": "centro de salud",
+  "lat": -0.3297277,
+  "lon": -78.4549824529727
+ },
+ {
+  "nombre": "Clínica Conocoto",
+  "tipo": "centro de salud",
+  "lat": -0.29385514999999995,
+  "lon": -78.47791461989584
+ },
+ {
+  "nombre": "Consultorio Medico Nueva Vida",
+  "tipo": "centro de salud",
+  "lat": -0.30483249999999995,
+  "lon": -78.47617152057407
+ },
+ {
+  "nombre": "Fundación Medica Monte Sinai",
+  "tipo": "centro de salud",
+  "lat": -0.3068284,
+  "lon": -78.45691478112069
+ },
+ {
+  "nombre": "Centro de Salud Fajardo",
+  "tipo": "centro de salud",
+  "lat": -0.34208605000000003,
+  "lon": -78.4668605995223
+ },
+ {
+  "nombre": "Clínica de Las Duchas",
+  "tipo": "centro de salud",
+  "lat": -0.24666305,
+  "lon": -78.52187655176955
+ },
+ {
+  "nombre": "Clínica de Especialidades Sur",
+  "tipo": "centro de salud",
+  "lat": -0.241032,
+  "lon": -78.52205950000001
+ },
+ {
+  "nombre": "Consulta Externa",
+  "tipo": "centro de salud",
+  "lat": -0.32199125,
+  "lon": -78.45081864131868
+ },
+ {
+  "nombre": "Laboratorios",
+  "tipo": "centro de salud",
+  "lat": -0.32225365,
+  "lon": -78.45048065476605
+ },
+ {
+  "nombre": "Centro Médico El Edén",
+  "tipo": "centro de salud",
+  "lat": -0.24037425,
+  "lon": -78.48665803214325
+ },
+ {
+  "nombre": "Policia Chiriyacu",
+  "tipo": "UPC o policía",
+  "lat": -0.2546085,
+  "lon": -78.5125237
+ },
+ {
+  "nombre": "(PAI) Obrero Independiente",
+  "tipo": "UPC o policía",
+  "lat": -0.2458961,
+  "lon": -78.491647
+ },
+ {
+  "nombre": "El Cabre NPC Editado",
+  "tipo": "UPC o policía",
+  "lat": -0.3312997,
+  "lon": -78.4565996
+ },
+ {
+  "nombre": "Capacitación Aspirantes F.F.A.A.-Policia",
+  "tipo": "UPC o policía",
+  "lat": -0.2453939,
+  "lon": -78.5137083
+ },
+ {
+  "nombre": "UPC Guangopólo",
+  "tipo": "UPC o policía",
+  "lat": -0.2594094,
+  "lon": -78.4525071
+ },
+ {
+  "nombre": "Subzona Pichincha No. 17",
+  "tipo": "UPC o policía",
+  "lat": -0.3292765,
+  "lon": -78.4566515
+ },
+ {
+  "nombre": "UPC",
+  "tipo": "UPC o policía",
+  "lat": -0.2918527,
+  "lon": -78.3985791
+ },
+ {
+  "nombre": "UPC San Juan",
+  "tipo": "UPC o policía",
+  "lat": -0.3020989,
+  "lon": -78.4858537
+ },
+ {
+  "nombre": "UPC La Patagonia",
+  "tipo": "UPC o policía",
+  "lat": -0.2306775,
+  "lon": -78.5223558
+ },
+ {
+  "nombre": "UPC MIRAVALLE",
+  "tipo": "UPC o policía",
+  "lat": -0.2520899,
+  "lon": -78.4933433
+ },
+ {
+  "nombre": "UPC BALCÓN DEL VALLE",
+  "tipo": "UPC o policía",
+  "lat": -0.2551202,
+  "lon": -78.4903816
+ },
+ {
+  "nombre": "UPC SAN JOSÉ DE MONJAS",
+  "tipo": "UPC o policía",
+  "lat": -0.2324565,
+  "lon": -78.4862544
+ },
+ {
+  "nombre": "Distrito de Policía Los Chillos Pintang",
+  "tipo": "UPC o policía",
+  "lat": -0.283796,
+  "lon": -78.4704484
+ },
+ {
+  "nombre": "UPC Patrimonio Familiar",
+  "tipo": "UPC o policía",
+  "lat": -0.2342255,
+  "lon": -78.4894486
+ },
+ {
+  "nombre": "Upc Ciudadela Mexico",
+  "tipo": "UPC o policía",
+  "lat": -0.2381014,
+  "lon": -78.5110839
+ },
+ {
+  "nombre": "UPC Alma Lojana",
+  "tipo": "UPC o policía",
+  "lat": -0.23412445,
+  "lon": -78.48248749999999
+ },
+ {
+  "nombre": "Policía Metropolitana De Quito",
+  "tipo": "UPC o policía",
+  "lat": -0.24093255,
+  "lon": -78.49609506206869
+ },
+ {
+  "nombre": "Rumiñahui",
+  "tipo": "UPC o policía",
+  "lat": -0.33123935000000004,
+  "lon": -78.44267686842814
+ },
+ {
+  "nombre": "Unidad de Policía Comunitaria San Sebastián",
+  "tipo": "UPC o policía",
+  "lat": -0.3312933,
+  "lon": -78.44554008681135
+ },
+ {
+  "nombre": "Policía de Tránsito",
+  "tipo": "UPC o policía",
+  "lat": -0.34340879999999996,
+  "lon": -78.4528024
+ },
+ {
+  "nombre": "Policia Comunitaria Fajardo",
+  "tipo": "UPC o policía",
+  "lat": -0.34165495,
+  "lon": -78.46649425000001
+ },
+ {
+  "nombre": "Unida de Policia Comunitaria La Forestal",
+  "tipo": "UPC o policía",
+  "lat": -0.25470175,
+  "lon": -78.50430091382978
+ },
+ {
+  "nombre": "UPC QUITO",
+  "tipo": "UPC o policía",
+  "lat": -0.30818619999999997,
+  "lon": -78.48791816207812
+ },
+ {
+  "nombre": "UPC Santa Teresita",
+  "tipo": "UPC o policía",
+  "lat": -0.2612657,
+  "lon": -78.51592428415604
+ },
+ {
+  "nombre": "Unidad de policía Comunitaria",
+  "tipo": "UPC o policía",
+  "lat": -0.2302746,
+  "lon": -78.50827460461832
+ },
+ {
+  "nombre": "UPC San",
+  "tipo": "UPC o policía",
+  "lat": -0.2287358,
+  "lon": -78.51277991524164
+ },
+ {
+  "nombre": "Cuerpo de Agentes de Control Metropolitano Quito",
+  "tipo": "UPC o policía",
+  "lat": -0.31311255,
+  "lon": -78.47821492814677
+ },
+ {
+  "nombre": "Gobierno Parroquial de Conocoto",
+  "tipo": "junta parroquial o municipio",
+  "lat": -0.29166345,
+  "lon": -78.47756499696516
+ },
+ {
+  "nombre": "Conj. Sol de Rumiñahui",
+  "tipo": "casa comunal",
+  "lat": -0.3459744,
+  "lon": -78.4367052
+ },
+ {
+  "nombre": "Fundación Fretless: El Domo, Cafret, Clases de Musica",
+  "tipo": "casa comunal",
+  "lat": -0.2314407,
+  "lon": -78.3987985
+ },
+ {
+  "nombre": "Academia Música Quinde",
+  "tipo": "casa comunal",
+  "lat": -0.2918515,
+  "lon": -78.4756883
+ },
+ {
+  "nombre": "Casa comunal",
+  "tipo": "casa comunal",
+  "lat": -0.3455304,
+  "lon": -78.4644997
+ },
+ {
+  "nombre": "Unicornio Eventos & Recepciones",
+  "tipo": "casa comunal",
+  "lat": -0.3269224,
+  "lon": -78.47502592388159
+ },
+ {
+  "nombre": "Casa Comunal Jardin del Valle",
+  "tipo": "casa comunal",
+  "lat": -0.22824529999999998,
+  "lon": -78.48397700245002
+ },
+ {
+  "nombre": "Terminal Playón de la Marin",
+  "tipo": "terminal de buses",
+  "lat": -0.230118,
+  "lon": -78.5065521
+ },
+ {
+  "nombre": "Redondel de la Villaflora",
+  "tipo": "terminal de buses",
+  "lat": -0.2444689,
+  "lon": -78.5190006
+ },
+ {
+  "nombre": "Buses a Amaguaña (Pasochoa)",
+  "tipo": "terminal de buses",
+  "lat": -0.2300201,
+  "lon": -78.5063349
+ },
+ {
+  "nombre": "Estación Sur \"El Recreo\"",
+  "tipo": "terminal de buses",
+  "lat": -0.2528571,
+  "lon": -78.5214691678802
+ },
+ {
+  "nombre": "Chiriyacu",
+  "tipo": "centro comercial",
+  "lat": -0.2487401,
+  "lon": -78.5181915
+ },
+ {
+  "nombre": "Centro Comercial El Recreo",
+  "tipo": "centro comercial",
+  "lat": -0.2528222,
+  "lon": -78.5221892
+ },
+ {
+  "nombre": "Plaza Fiorella",
+  "tipo": "centro comercial",
+  "lat": -0.2771556,
+  "lon": -78.4658074
+ },
+ {
+  "nombre": "Puruhá Shopping",
+  "tipo": "centro comercial",
+  "lat": -0.291434,
+  "lon": -78.4475949
+ },
+ {
+  "nombre": "Centro Comercial Alondras",
+  "tipo": "centro comercial",
+  "lat": -0.2904493,
+  "lon": -78.4458906
+ },
+ {
+  "nombre": "Agapanthus Plaza",
+  "tipo": "centro comercial",
+  "lat": -0.3322549,
+  "lon": -78.4791785
+ },
+ {
+  "nombre": "Santa María Villaflora",
+  "tipo": "centro comercial",
+  "lat": -0.2441536,
+  "lon": -78.51778359875155
+ },
+ {
+  "nombre": "Mini Mi comisariato",
+  "tipo": "centro comercial",
+  "lat": -0.2912981,
+  "lon": -78.4477825
+ },
+ {
+  "nombre": "River Mall",
+  "tipo": "centro comercial",
+  "lat": -0.32417535,
+  "lon": -78.44851532299565
+ },
+ {
+  "nombre": "Santa Maria",
+  "tipo": "centro comercial",
+  "lat": -0.32962084999999997,
+  "lon": -78.45134163406311
+ },
+ {
+  "nombre": "Plaza Del Valle",
+  "tipo": "centro comercial",
+  "lat": -0.3002451,
+  "lon": -78.45967895559238
+ },
+ {
+  "nombre": "Plaza Ilalo",
+  "tipo": "centro comercial",
+  "lat": -0.29130655,
+  "lon": -78.44661284068685
+ },
+ {
+  "nombre": "MegaMaxi",
+  "tipo": "supermercado",
+  "lat": -0.2507456,
+  "lon": -78.5226882
+ },
+ {
+  "nombre": "SUPER AKI PLAZA DEL VALLE",
+  "tipo": "supermercado",
+  "lat": -0.3003762,
+  "lon": -78.459619
+ },
+ {
+  "nombre": "C.C. River Mall",
+  "tipo": "supermercado",
+  "lat": -0.3239943,
+  "lon": -78.4491663
+ },
+ {
+  "nombre": "Mega Santa Maria",
+  "tipo": "supermercado",
+  "lat": -0.3293753,
+  "lon": -78.4510087
+ },
+ {
+  "nombre": "Magda Supermercados",
+  "tipo": "supermercado",
+  "lat": -0.323821,
+  "lon": -78.4488201
+ },
+ {
+  "nombre": "Micro Mercado Berrezueta",
+  "tipo": "supermercado",
+  "lat": -0.2808122,
+  "lon": -78.4644659
+ },
+ {
+  "nombre": "TIA",
+  "tipo": "supermercado",
+  "lat": -0.3287786,
+  "lon": -78.4504646
+ },
+ {
+  "nombre": "SU MINI GOLOSITO",
+  "tipo": "supermercado",
+  "lat": -0.2599455,
+  "lon": -78.5072287
+ },
+ {
+  "nombre": "Tienda de Don Moisés",
+  "tipo": "supermercado",
+  "lat": -0.251272,
+  "lon": -78.4963173
+ },
+ {
+  "nombre": "Supermercados Santa Maria",
+  "tipo": "supermercado",
+  "lat": -0.2444499,
+  "lon": -78.5178812
+ },
+ {
+  "nombre": "rosita",
+  "tipo": "supermercado",
+  "lat": -0.2297706,
+  "lon": -78.506014
+ },
+ {
+  "nombre": "tienda Don Velazco",
+  "tipo": "supermercado",
+  "lat": -0.2431649,
+  "lon": -78.4941533
+ },
+ {
+  "nombre": "oriental",
+  "tipo": "supermercado",
+  "lat": -0.2429992,
+  "lon": -78.5131246
+ },
+ {
+  "nombre": "DISTRIALIMENTOS CÍA. LTDA.",
+  "tipo": "supermercado",
+  "lat": -0.2888224,
+  "lon": -78.4439172
+ },
+ {
+  "nombre": "MARKET",
+  "tipo": "supermercado",
+  "lat": -0.3457991,
+  "lon": -78.4556934
+ },
+ {
+  "nombre": "Víveres Mirian",
+  "tipo": "supermercado",
+  "lat": -0.278101,
+  "lon": -78.4708568
+ },
+ {
+  "nombre": "Víveres Elizabeth",
+  "tipo": "supermercado",
+  "lat": -0.2515822,
+  "lon": -78.511747
+ },
+ {
+  "nombre": "víveres Dieguito",
+  "tipo": "supermercado",
+  "lat": -0.3425491,
+  "lon": -78.4452833
+ },
+ {
+  "nombre": "Ventas plus",
+  "tipo": "supermercado",
+  "lat": -0.2676343,
+  "lon": -78.4897565
+ },
+ {
+  "nombre": "Panadería sr Carlos Molino",
+  "tipo": "supermercado",
+  "lat": -0.2322866,
+  "lon": -78.4489364
+ },
+ {
+  "nombre": "Panadería Diego Medina",
+  "tipo": "supermercado",
+  "lat": -0.2314289,
+  "lon": -78.4493348
+ },
+ {
+  "nombre": "Panadería Anthony",
+  "tipo": "supermercado",
+  "lat": -0.3053683,
+  "lon": -78.4965365
+ },
+ {
+  "nombre": "última parada de buses San Juan de Conocoto",
+  "tipo": "supermercado",
+  "lat": -0.3049588,
+  "lon": -78.4963159
+ },
+ {
+  "nombre": "Guanoluisa Amada",
+  "tipo": "supermercado",
+  "lat": -0.3012208,
+  "lon": -78.4892339
+ },
+ {
+  "nombre": "Janeth de los angeles moposita",
+  "tipo": "supermercado",
+  "lat": -0.2957273,
+  "lon": -78.4649344
+ },
+ {
+  "nombre": "Jimenez carmen internet",
+  "tipo": "supermercado",
+  "lat": -0.3275484,
+  "lon": -78.4458223
+ },
+ {
+  "nombre": "Panadería trigo de Oro",
+  "tipo": "supermercado",
+  "lat": -0.3294003,
+  "lon": -78.4286755
+ },
+ {
+  "nombre": "Víveres La Vicera Azul",
+  "tipo": "supermercado",
+  "lat": -0.3340201,
+  "lon": -78.4157589
+ },
+ {
+  "nombre": "Narvaez Johana",
+  "tipo": "supermercado",
+  "lat": -0.348555,
+  "lon": -78.429674
+ },
+ {
+  "nombre": "Distribuidora La Perla",
+  "tipo": "supermercado",
+  "lat": -0.2539912,
+  "lon": -78.5059516
+ },
+ {
+  "nombre": "Mercado de la Hospitalaria",
+  "tipo": "supermercado",
+  "lat": -0.2792732,
+  "lon": -78.4736869
+ },
+ {
+  "nombre": "Light Roller Store",
+  "tipo": "supermercado",
+  "lat": -0.3476942,
+  "lon": -78.4436749
+ },
+ {
+  "nombre": "Supermaxi",
+  "tipo": "supermercado",
+  "lat": -0.2925694,
+  "lon": -78.455891
+ },
+ {
+  "nombre": "Elizabeth Analuca",
+  "tipo": "supermercado",
+  "lat": -0.3307405,
+  "lon": -78.4080808
+ },
+ {
+  "nombre": "Dino market",
+  "tipo": "supermercado",
+  "lat": -0.3218857,
+  "lon": -78.4854292
+ },
+ {
+  "nombre": "HiperMarket",
+  "tipo": "supermercado",
+  "lat": -0.2836873,
+  "lon": -78.4966801
+ },
+ {
+  "nombre": "comercial",
+  "tipo": "supermercado",
+  "lat": -0.268662,
+  "lon": -78.4633973
+ },
+ {
+  "nombre": "Supermercado Alex",
+  "tipo": "supermercado",
+  "lat": -0.2275626,
+  "lon": -78.5133126
+ },
+ {
+  "nombre": "Yapadita",
+  "tipo": "supermercado",
+  "lat": -0.34621,
+  "lon": -78.4305146
+ },
+ {
+  "nombre": "La Economía",
+  "tipo": "supermercado",
+  "lat": -0.3464723,
+  "lon": -78.4306048
+ },
+ {
+  "nombre": "TuTi",
+  "tipo": "supermercado",
+  "lat": -0.2911138,
+  "lon": -78.4652777
+ },
+ {
+  "nombre": "rosa bastidas francesa",
+  "tipo": "supermercado",
+  "lat": -0.3289926,
+  "lon": -78.4981552
+ },
+ {
+  "nombre": "Viveres Yesenia",
+  "tipo": "supermercado",
+  "lat": -0.3012672,
+  "lon": -78.5202861
+ },
+ {
+  "nombre": "Viveres Karito",
+  "tipo": "supermercado",
+  "lat": -0.2994342,
+  "lon": -78.5069177
+ },
+ {
+  "nombre": "290 TIA",
+  "tipo": "supermercado",
+  "lat": -0.29350305,
+  "lon": -78.47864205380336
+ },
+ {
+  "nombre": "MI COMISARIATO",
+  "tipo": "supermercado",
+  "lat": -0.23982185,
+  "lon": -78.52205511531292
+ },
+ {
+  "nombre": "El Regalon",
+  "tipo": "supermercado",
+  "lat": -0.2803717,
+  "lon": -78.4714864133199
+ },
+ {
+  "nombre": "Tía",
+  "tipo": "supermercado",
+  "lat": -0.2498582,
+  "lon": -78.52073133638515
+ },
+ {
+  "nombre": "Akí",
+  "tipo": "supermercado",
+  "lat": -0.32991729999999997,
+  "lon": -78.4505271303979
+ },
+ {
+  "nombre": "Selecto",
+  "tipo": "supermercado",
+  "lat": -0.24363184999999998,
+  "lon": -78.51987008308473
+ },
+ {
+  "nombre": "Distribuidora Stop Market",
+  "tipo": "supermercado",
+  "lat": -0.24399094999999998,
+  "lon": -78.51962298237794
+ },
+ {
+  "nombre": "MicroMercado La Colina",
+  "tipo": "supermercado",
+  "lat": -0.23600690000000002,
+  "lon": -78.51399669559379
+ },
+ {
+  "nombre": "Ana María Market",
+  "tipo": "supermercado",
+  "lat": -0.30007680000000003,
+  "lon": -78.45091636177364
+ },
+ {
+  "nombre": "terreno municipal",
+  "tipo": "parque",
+  "lat": -0.3365386,
+  "lon": -78.4394128
+ },
+ {
+  "nombre": "Parque Santa Clara",
+  "tipo": "parque",
+  "lat": -0.3325756,
+  "lon": -78.4406071
+ },
+ {
+  "nombre": "Parque La Herradura",
+  "tipo": "parque",
+  "lat": -0.2808343,
+  "lon": -78.4632882
+ },
+ {
+  "nombre": "Parque Urb. San jose del valle",
+  "tipo": "parque",
+  "lat": -0.3103772,
+  "lon": -78.4674602
+ },
+ {
+  "nombre": "Parque Gribaldo Miño",
+  "tipo": "parque",
+  "lat": -0.3147958,
+  "lon": -78.4726333
+ },
+ {
+  "nombre": "El Trebol",
+  "tipo": "parque",
+  "lat": -0.2325092,
+  "lon": -78.5035076
+ },
+ {
+  "nombre": "Parque La Armenia",
+  "tipo": "parque",
+  "lat": -0.2678098,
+  "lon": -78.470497
+ },
+ {
+  "nombre": "Parque Metropolitano del Sur",
+  "tipo": "parque",
+  "lat": -0.3414176,
+  "lon": -78.521931
+ },
+ {
+  "nombre": "Urb. Navarra 2",
+  "tipo": "parque",
+  "lat": -0.3261165,
+  "lon": -78.43375
+ },
+ {
+  "nombre": "EQ. RECONTEC 08",
+  "tipo": "parque",
+  "lat": -0.3449873,
+  "lon": -78.4893406
+ },
+ {
+  "nombre": "CENTRO DE INVESTIGACION JAMBATU",
+  "tipo": "parque",
+  "lat": -0.2962137,
+  "lon": -78.4605364
+ },
+ {
+  "nombre": "Parque 6 de Junio",
+  "tipo": "parque",
+  "lat": -0.3126276,
+  "lon": -78.4784651
+ },
+ {
+  "nombre": "AREA DE DESCANSO",
+  "tipo": "parque",
+  "lat": -0.2600275,
+  "lon": -78.4182342
+ },
+ {
+  "nombre": "parque amarillo",
+  "tipo": "parque",
+  "lat": -0.2389518,
+  "lon": -78.4888356
+ },
+ {
+  "nombre": "parque central lumbisi",
+  "tipo": "parque",
+  "lat": -0.2319757,
+  "lon": -78.4486249
+ },
+ {
+  "nombre": "Cancha Deportiva",
+  "tipo": "parque",
+  "lat": -0.3235191,
+  "lon": -78.4524719
+ },
+ {
+  "nombre": "Parque la concordia",
+  "tipo": "parque",
+  "lat": -0.3054717,
+  "lon": -78.4565443
+ },
+ {
+  "nombre": "Parque de los Enamorados",
+  "tipo": "parque",
+  "lat": -0.24443165,
+  "lon": -78.52107473266126
+ },
+ {
+  "nombre": "Parque Metropolitano de La Armenia",
+  "tipo": "parque",
+  "lat": -0.27055989999999996,
+  "lon": -78.46911573437063
+ },
+ {
+  "nombre": "Cuscungo",
+  "tipo": "parque",
+  "lat": -0.23197845,
+  "lon": -78.48523404123237
+ },
+ {
+  "nombre": "Parque Central Juan de Salinas",
+  "tipo": "parque",
+  "lat": -0.32888655,
+  "lon": -78.44835568427348
+ },
+ {
+  "nombre": "Canchas",
+  "tipo": "parque",
+  "lat": -0.31405550000000004,
+  "lon": -78.48073035
+ },
+ {
+  "nombre": "Parque",
+  "tipo": "parque",
+  "lat": -0.330217,
+  "lon": -78.47754926062646
+ },
+ {
+  "nombre": "Parque Turismo",
+  "tipo": "parque",
+  "lat": -0.32719175,
+  "lon": -78.45052072840414
+ },
+ {
+  "nombre": "Parque Central Conocoto",
+  "tipo": "parque",
+  "lat": -0.29201465000000004,
+  "lon": -78.47781539897545
+ },
+ {
+  "nombre": "Parque San Rafael",
+  "tipo": "parque",
+  "lat": -0.3095728,
+  "lon": -78.4526361
+ },
+ {
+  "nombre": "Parque La Moya",
+  "tipo": "parque",
+  "lat": -0.3006151,
+  "lon": -78.47274019810763
+ },
+ {
+  "nombre": "Parque central de San Pedro de Taboada",
+  "tipo": "parque",
+  "lat": -0.32063465,
+  "lon": -78.46196467777384
+ },
+ {
+  "nombre": "Parque Cumandá",
+  "tipo": "parque",
+  "lat": -0.22860875,
+  "lon": -78.51133297827212
+ },
+ {
+  "nombre": "Parque Central Alangasí",
+  "tipo": "parque",
+  "lat": -0.3082424,
+  "lon": -78.4151778180312
+ },
+ {
+  "nombre": "Parque municipal El Tingo",
+  "tipo": "parque",
+  "lat": -0.28842959999999995,
+  "lon": -78.44199433737592
+ },
+ {
+  "nombre": "Parque Itchimbía",
+  "tipo": "parque",
+  "lat": -0.22306145,
+  "lon": -78.49975292820176
+ },
+ {
+  "nombre": "Parque 17 de Julio",
+  "tipo": "parque",
+  "lat": -0.257639,
+  "lon": -78.51634132820656
+ },
+ {
+  "nombre": "Parque de Lumbisí",
+  "tipo": "parque",
+  "lat": -0.2321618,
+  "lon": -78.44868118601096
+ },
+ {
+  "nombre": "Los Arrayanes",
+  "tipo": "parque",
+  "lat": -0.31253664999999997,
+  "lon": -78.47840285183005
+ },
+ {
+  "nombre": "Parque Urb. Manantial",
+  "tipo": "parque",
+  "lat": -0.3130721,
+  "lon": -78.49663069298798
+ },
+ {
+  "nombre": "Parque Santa Ana 1",
+  "tipo": "parque",
+  "lat": -0.2390486,
+  "lon": -78.52009463178655
+ },
+ {
+  "nombre": "Parque De La Mujer",
+  "tipo": "parque",
+  "lat": -0.29257239999999995,
+  "lon": -78.44945265
+ },
+ {
+  "nombre": "Parque San Isidro",
+  "tipo": "parque",
+  "lat": -0.32531815,
+  "lon": -78.46222118287153
+ },
+ {
+  "nombre": "Parque Ferroviaria Alta",
+  "tipo": "parque",
+  "lat": -0.260193,
+  "lon": -78.50691346782656
+ },
+ {
+  "nombre": "Parque 1 Puente de Piedra Etapa 2",
+  "tipo": "parque",
+  "lat": -0.31564965,
+  "lon": -78.48302502999863
+ },
+ {
+  "nombre": "Parque Central de Guangopolo",
+  "tipo": "parque",
+  "lat": -0.25878305,
+  "lon": -78.45176352432334
+ },
+ {
+  "nombre": "Parque Ex Alumnos La Salle",
+  "tipo": "parque",
+  "lat": -0.3105607,
+  "lon": -78.48859373294981
+ },
+ {
+  "nombre": "Parque El Oasis",
+  "tipo": "parque",
+  "lat": -0.3236726,
+  "lon": -78.45812550538352
+ },
+ {
+  "nombre": "Área verde Conjunto Tarento",
+  "tipo": "parque",
+  "lat": -0.28579164999999995,
+  "lon": -78.46279479394735
+ },
+ {
+  "nombre": "Parque de los planetas",
+  "tipo": "parque",
+  "lat": -0.28720195,
+  "lon": -78.45293337916667
+ },
+ {
+  "nombre": "Cancha de Ecuavoley Chimbacalle",
+  "tipo": "parque",
+  "lat": -0.2452846,
+  "lon": -78.51429074908799
+ },
+ {
+  "nombre": "PARQUE CUSCUNGO",
+  "tipo": "parque",
+  "lat": -0.23147805,
+  "lon": -78.49812094171354
+ },
+ {
+  "nombre": "Parque Spencer",
+  "tipo": "parque",
+  "lat": -0.23999684999999998,
+  "lon": -78.5119694305398
+ },
+ {
+  "nombre": "Parque Fulton",
+  "tipo": "parque",
+  "lat": -0.23783505,
+  "lon": -78.51101865364498
+ },
+ {
+  "nombre": "Parque de Chimbacalle",
+  "tipo": "parque",
+  "lat": -0.24014825,
+  "lon": -78.51456574257412
+ },
+ {
+  "nombre": "Area Verde ESPE",
+  "tipo": "parque",
+  "lat": -0.31381775,
+  "lon": -78.44459801383388
+ },
+ {
+  "nombre": "Los patos",
+  "tipo": "parque",
+  "lat": -0.31340215,
+  "lon": -78.44511426780514
+ },
+ {
+  "nombre": "Parque Espe",
+  "tipo": "parque",
+  "lat": -0.31546090000000004,
+  "lon": -78.44355674561054
+ },
+ {
+  "nombre": "Área verde",
+  "tipo": "parque",
+  "lat": -0.31562555000000003,
+  "lon": -78.44274536248935
+ },
+ {
+  "nombre": "Redondel El Colibrí",
+  "tipo": "parque",
+  "lat": -0.33238775,
+  "lon": -78.43455056317902
+ },
+ {
+  "nombre": "Parque Puente Amarillo",
+  "tipo": "parque",
+  "lat": -0.2416389,
+  "lon": -78.486567417967
+ },
+ {
+  "nombre": "Parque Edén del Valle",
+  "tipo": "parque",
+  "lat": -0.23967605,
+  "lon": -78.48633456810725
+ },
+ {
+  "nombre": "Parque Césped Sector 4",
+  "tipo": "parque",
+  "lat": -0.23937595,
+  "lon": -78.487168395369
+ },
+ {
+  "nombre": "Juegos Monserrat Alto",
+  "tipo": "parque",
+  "lat": -0.2633259,
+  "lon": -78.49834710834459
+ },
+ {
+  "nombre": "Juegos/cancha Monserrat",
+  "tipo": "parque",
+  "lat": -0.262448,
+  "lon": -78.49781701463922
+ },
+ {
+  "nombre": "Parque y Canchas Deportivas Barrio Huertos Familiares Siete de Agosto",
+  "tipo": "parque",
+  "lat": -0.33010344999999996,
+  "lon": -78.4072648001655
+ },
+ {
+  "nombre": "Parque Urbanización Banco del Pichincha",
+  "tipo": "parque",
+  "lat": -0.30333469999999996,
+  "lon": -78.48396466940548
+ },
+ {
+  "nombre": "PARQUE PEDRO DE MERCADO",
+  "tipo": "parque",
+  "lat": -0.22690495,
+  "lon": -78.48364895238095
+ },
+ {
+  "nombre": "PARQUE-CONCHA ACÚSTICA",
+  "tipo": "parque",
+  "lat": -0.2274444,
+  "lon": -78.48374750879513
+ },
+ {
+  "nombre": "Parque Lineal Santa Clara",
+  "tipo": "parque",
+  "lat": -0.33116795,
+  "lon": -78.44137441648024
+ },
+ {
+  "nombre": "Bolevard San Pedro",
+  "tipo": "parque",
+  "lat": -0.33138665,
+  "lon": -78.45932347884761
+ },
+ {
+  "nombre": "Parque Urbanización La Colina",
+  "tipo": "parque",
+  "lat": -0.3127549,
+  "lon": -78.44056614135768
+ },
+ {
+  "nombre": "Parque Moni",
+  "tipo": "parque",
+  "lat": -0.2987271,
+  "lon": -78.45789466748467
+ },
+ {
+  "nombre": "SOLIDARIO",
+  "tipo": "parque",
+  "lat": -0.3101506,
+  "lon": -78.44558623091696
+ },
+ {
+  "nombre": "PARTER NARANJO",
+  "tipo": "parque",
+  "lat": -0.3125316,
+  "lon": -78.45267867573273
+ },
+ {
+  "nombre": "Parque La Serrana",
+  "tipo": "parque",
+  "lat": -0.34015645,
+  "lon": -78.44978115485804
+ },
+ {
+  "nombre": "Garden",
+  "tipo": "parque",
+  "lat": -0.29557705,
+  "lon": -78.48986594421945
+ },
+ {
+  "nombre": "Lugar para acampar",
+  "tipo": "parque",
+  "lat": -0.32287845000000004,
+  "lon": -78.51398038055926
+ },
+ {
+  "nombre": "Panecillo",
+  "tipo": "parque",
+  "lat": -0.22888514999999998,
+  "lon": -78.51813267041982
+ },
+ {
+  "nombre": "Estadio San Miguel de Chachas",
+  "tipo": "estadio",
+  "lat": -0.2915788,
+  "lon": -78.5067653
+ },
+ {
+  "nombre": "Estadio Selva Alegre",
+  "tipo": "estadio",
+  "lat": -0.3412054,
+  "lon": -78.4334755
+ },
+ {
+  "nombre": "Estadio Rumiñahui",
+  "tipo": "estadio",
+  "lat": -0.3292733,
+  "lon": -78.4459017
+ },
+ {
+  "nombre": "Estadio Chimbacalle",
+  "tipo": "estadio",
+  "lat": -0.24659465,
+  "lon": -78.51492233530128
+ },
+ {
+  "nombre": "Estadio La Moya",
+  "tipo": "estadio",
+  "lat": -0.29998755,
+  "lon": -78.47203769416072
+ },
+ {
+  "nombre": "Estadio Cantonal de Ruminahui",
+  "tipo": "estadio",
+  "lat": -0.32912505000000003,
+  "lon": -78.44526305
+ },
+ {
+  "nombre": "Coliseo Colegio Farina",
+  "tipo": "estadio",
+  "lat": -0.2936879,
+  "lon": -78.46182456581816
+ },
+ {
+  "nombre": "Estadio Lumbisi",
+  "tipo": "estadio",
+  "lat": -0.2295026,
+  "lon": -78.45202567201761
+ },
+ {
+  "nombre": "LDB San Carlos Alangasí",
+  "tipo": "estadio",
+  "lat": -0.29790384999999997,
+  "lon": -78.44624395732072
+ },
+ {
+  "nombre": "Liga de María Guadalupe",
+  "tipo": "estadio",
+  "lat": -0.241785,
+  "lon": -78.4774703
+ },
+ {
+  "nombre": "Estadio Banco Guayaquil",
+  "tipo": "estadio",
+  "lat": -0.349283,
+  "lon": -78.47058530281427
+ }
+]
